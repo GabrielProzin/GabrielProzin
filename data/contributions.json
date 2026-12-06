@@ -1,50 +1,15 @@
 {
  "usuario": "GabrielProzin",
- "gerado_em": "2026-12-05T18:03:55+00:00",
- "total": 240,
- "maior_sequencia": 25,
+ "gerado_em": "2026-12-06T17:56:21+00:00",
+ "total": 224,
+ "maior_sequencia": 18,
  "sequencia_atual": 0,
  "melhor_dia": {
   "data": "2026-10-21",
   "n": 33
  },
- "dias_ativos": 76,
+ "dias_ativos": 69,
  "dias": [
-  {
-   "data": "2025-11-30",
-   "nivel": 1,
-   "n": 1
-  },
-  {
-   "data": "2025-12-01",
-   "nivel": 1,
-   "n": 2
-  },
-  {
-   "data": "2025-12-02",
-   "nivel": 1,
-   "n": 4
-  },
-  {
-   "data": "2025-12-03",
-   "nivel": 1,
-   "n": 2
-  },
-  {
-   "data": "2025-12-04",
-   "nivel": 2,
-   "n": 5
-  },
-  {
-   "data": "2025-12-05",
-   "nivel": 1,
-   "n": 1
-  },
-  {
-   "data": "2025-12-06",
-   "nivel": 1,
-   "n": 1
-  },
   {
    "data": "2025-12-07",
    "nivel": 1,
@@ -1862,6 +1827,11 @@
   },
   {
    "data": "2026-12-05",
+   "nivel": 0,
+   "n": 0
+  },
+  {
+   "data": "2026-12-06",
    "nivel": 0,
    "n": 0
   }
