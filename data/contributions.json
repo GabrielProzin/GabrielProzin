@@ -1,6 +1,6 @@
 {
  "usuario": "GabrielProzin",
- "gerado_em": "2026-12-07T22:56:39+00:00",
+ "gerado_em": "2026-12-08T21:25:07+00:00",
  "total": 224,
  "maior_sequencia": 18,
  "sequencia_atual": 0,
@@ -1837,6 +1837,11 @@
   },
   {
    "data": "2026-12-07",
+   "nivel": 0,
+   "n": 0
+  },
+  {
+   "data": "2026-12-08",
    "nivel": 0,
    "n": 0
   }
